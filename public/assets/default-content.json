@@ -1,0 +1,201 @@
+{
+  "hero": {
+    "line1": "Tiga Tujuh",
+    "line2": "yang Kita Tuju",
+    "description": "Dari lorong tempat kita tinggal, lahir cerita tentang lingkungan yang dirawat bersama dan langkah kecil yang terus bergerak.",
+    "image": "/assets/hero-lorong-white.webp"
+  },
+  "stats": {
+    "households": null,
+    "residents": null,
+    "award": "10 RT"
+  },
+  "news": [
+    {
+      "id": "award",
+      "title": "RT 003/RW 001 Maradekaya masuk daftar RT terbaik",
+      "description": "Upaya warga menjaga kebersihan dan mengelola sampah mendapat apresiasi dalam lomba tingkat Kota Makassar.",
+      "category": "PENGHARGAAN",
+      "date": "2026-11-09",
+      "image": "/assets/dokumentasi/lorong.webp",
+      "url": "https://telstar1027fm.com/2026/11/11/daftar-rt-rw-terbaik-kelola-kebersihan-se-makassar-dapat-hadiah-rp100-juta-dari-wali-kota/"
+    },
+    {
+      "id": "kunjungan",
+      "title": "Malam Weekend Kuliner dan kunjungan Wali Kota",
+      "description": "Warga menyambut kunjungan Wali Kota Makassar dan memperlihatkan lingkungan yang mereka tata bersama.",
+      "category": "KUNJUNGAN",
+      "date": "2026-08-01",
+      "image": "/assets/dokumentasi/kebersamaan.webp",
+      "url": "https://makassarinsight.com/read/appi-dorong-rt-rw-integrasikan-pengelolaan-sampah-urban-farming-dan-ekonomi"
+    }
+  ],
+  "albums": [
+    {
+      "id": "gerak",
+      "title": "Gerak bersama di Lorong 37",
+      "description": "Warga bergerak bersama di jalan lorong. Nama dan tanggal kegiatan masih menunggu keterangan dari RT.",
+      "date": "",
+      "photos": [
+        "/assets/dokumentasi/foto-01.webp",
+        "/assets/dokumentasi/foto-03.webp",
+        "/assets/dokumentasi/foto-26.webp",
+        "/assets/dokumentasi/foto-29.webp",
+        "/assets/dokumentasi/foto-35.webp",
+        "/assets/dokumentasi/foto-37.webp"
+      ]
+    },
+    {
+      "id": "pertemuan",
+      "title": "Ketika warga berkumpul",
+      "description": "Warga dan tamu berkumpul dalam kegiatan bersama di lingkungan lorong. Rincian acara akan dilengkapi dari catatan RT.",
+      "date": "",
+      "photos": [
+        "/assets/dokumentasi/foto-12.webp",
+        "/assets/dokumentasi/foto-14.webp",
+        "/assets/dokumentasi/foto-17.webp",
+        "/assets/dokumentasi/foto-19.webp",
+        "/assets/dokumentasi/foto-20.webp",
+        "/assets/dokumentasi/foto-21.webp",
+        "/assets/dokumentasi/foto-22.webp",
+        "/assets/dokumentasi/foto-24.webp",
+        "/assets/dokumentasi/foto-25.webp",
+        "/assets/dokumentasi/foto-30.webp",
+        "/assets/dokumentasi/foto-33.webp",
+        "/assets/dokumentasi/foto-34.webp"
+      ]
+    },
+    {
+      "id": "kunjungan",
+      "title": "Momen bersama warga dan tamu",
+      "description": "Dokumentasi kebersamaan warga bersama para tamu di Lorong 37.",
+      "date": "",
+      "photos": [
+        "/assets/dokumentasi/foto-02.webp",
+        "/assets/dokumentasi/foto-05.webp",
+        "/assets/dokumentasi/foto-06.webp",
+        "/assets/dokumentasi/foto-08.webp",
+        "/assets/dokumentasi/foto-10.webp",
+        "/assets/dokumentasi/foto-11.webp",
+        "/assets/dokumentasi/foto-16.webp",
+        "/assets/dokumentasi/foto-18.webp",
+        "/assets/dokumentasi/foto-23.webp",
+        "/assets/dokumentasi/foto-27.webp",
+        "/assets/dokumentasi/foto-28.webp",
+        "/assets/dokumentasi/foto-31.webp",
+        "/assets/dokumentasi/foto-36.webp",
+        "/assets/dokumentasi/foto-38.webp"
+      ]
+    },
+    {
+      "id": "lingkungan",
+      "title": "Ruang hidup di Lorong 37",
+      "description": "Suasana lingkungan, tanaman, dan ruang yang dirawat warga.",
+      "date": "",
+      "photos": [
+        "/assets/dokumentasi/foto-04.webp",
+        "/assets/dokumentasi/foto-07.webp",
+        "/assets/dokumentasi/foto-09.webp",
+        "/assets/dokumentasi/foto-15.webp",
+        "/assets/dokumentasi/foto-32.webp",
+        "/assets/dokumentasi/foto-39.webp"
+      ]
+    },
+    {
+      "id": "lainnya",
+      "title": "Arsip warga",
+      "description": "Dokumentasi lain dari arsip Lorong 37.",
+      "date": "",
+      "photos": [
+        "/assets/dokumentasi/foto-13.webp"
+      ]
+    }
+  ],
+  "upcoming": {
+    "id": "",
+    "title": "",
+    "description": "",
+    "date": "",
+    "location": "",
+    "poster": "",
+    "active": false
+  },
+  "videos": [
+    {
+      "id": "video-01",
+      "title": "Kegiatan gerak bersama",
+      "src": "/assets/dokumentasi/video-01.mp4",
+      "poster": "/assets/dokumentasi/video-01.webp"
+    },
+    {
+      "id": "video-02",
+      "title": "Suasana lingkungan malam",
+      "src": "/assets/dokumentasi/video-02.mp4",
+      "poster": "/assets/dokumentasi/video-02.webp"
+    },
+    {
+      "id": "video-03",
+      "title": "Suasana lingkungan lorong",
+      "src": "/assets/dokumentasi/video-03.mp4",
+      "poster": "/assets/dokumentasi/video-03.webp"
+    },
+    {
+      "id": "video-04",
+      "title": "Suasana lorong pada malam hari",
+      "src": "/assets/dokumentasi/video-04.mp4",
+      "poster": "/assets/dokumentasi/video-04.webp"
+    },
+    {
+      "id": "video-05",
+      "title": "Payung lorong di malam hari",
+      "src": "/assets/dokumentasi/video-05.mp4",
+      "poster": "/assets/dokumentasi/video-05.webp"
+    },
+    {
+      "id": "video-06",
+      "title": "Suasana jalan lorong",
+      "src": "/assets/dokumentasi/video-06.mp4",
+      "poster": "/assets/dokumentasi/video-06.webp"
+    },
+    {
+      "id": "video-07",
+      "title": "Tanaman di lingkungan warga",
+      "src": "/assets/dokumentasi/video-07.mp4",
+      "poster": "/assets/dokumentasi/video-07.webp"
+    },
+    {
+      "id": "video-08",
+      "title": "Kegiatan gerak bersama",
+      "src": "/assets/dokumentasi/video-08.mp4",
+      "poster": "/assets/dokumentasi/video-08.webp"
+    },
+    {
+      "id": "video-09",
+      "title": "Lingkungan dan tanaman",
+      "src": "/assets/dokumentasi/video-09.mp4",
+      "poster": "/assets/dokumentasi/video-09.webp"
+    },
+    {
+      "id": "video-10",
+      "title": "Gerak bersama warga",
+      "src": "/assets/dokumentasi/video-10.mp4",
+      "poster": "/assets/dokumentasi/video-10.webp"
+    },
+    {
+      "id": "video-11",
+      "title": "Kegiatan warga di lorong",
+      "src": "/assets/dokumentasi/video-11.mp4",
+      "poster": "/assets/dokumentasi/video-11.webp"
+    },
+    {
+      "id": "video-12",
+      "title": "Kegiatan gerak bersama",
+      "src": "/assets/dokumentasi/video-12.mp4",
+      "poster": "/assets/dokumentasi/video-12.webp"
+    }
+  ],
+  "about": {
+    "title": "Tempat tinggal yang kita rawat bersama",
+    "description": "Di Jalan Sungai Limboto, Kelurahan Maradekaya, warga RT 003/RW 001 menata lingkungan dan menghidupkan kegiatan bersama. Website ini menyimpan cerita serta perkembangan yang lahir dari keseharian mereka."
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "photos": [
+    {
+      "id": "foto-01",
+      "src": "/assets/dokumentasi/foto-01.webp",
+      "category": "gerak",
+      "alt": "Dokumentasi kegiatan gerak bersama warga"
+    },
+    {
+      "id": "foto-02",
+      "src": "/assets/dokumentasi/foto-02.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-03",
+      "src": "/assets/dokumentasi/foto-03.webp",
+      "category": "gerak",
+      "alt": "Dokumentasi kegiatan gerak bersama warga"
+    },
+    {
+      "id": "foto-04",
+      "src": "/assets/dokumentasi/foto-04.webp",
+      "category": "lingkungan",
+      "alt": "Dokumentasi suasana lingkungan lorong"
+    },
+    {
+      "id": "foto-05",
+      "src": "/assets/dokumentasi/foto-05.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-06",
+      "src": "/assets/dokumentasi/foto-06.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-07",
+      "src": "/assets/dokumentasi/foto-07.webp",
+      "category": "lingkungan",
+      "alt": "Dokumentasi suasana lingkungan lorong"
+    },
+    {
+      "id": "foto-08",
+      "src": "/assets/dokumentasi/foto-08.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-09",
+      "src": "/assets/dokumentasi/foto-09.webp",
+      "category": "lingkungan",
+      "alt": "Dokumentasi suasana lingkungan lorong"
+    },
+    {
+      "id": "foto-10",
+      "src": "/assets/dokumentasi/foto-10.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-11",
+      "src": "/assets/dokumentasi/foto-11.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-12",
+      "src": "/assets/dokumentasi/foto-12.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-13",
+      "src": "/assets/dokumentasi/foto-13.webp",
+      "category": "lainnya",
+      "alt": "Dokumentasi arsip warga"
+    },
+    {
+      "id": "foto-14",
+      "src": "/assets/dokumentasi/foto-14.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-15",
+      "src": "/assets/dokumentasi/foto-15.webp",
+      "category": "lingkungan",
+      "alt": "Dokumentasi suasana lingkungan lorong"
+    },
+    {
+      "id": "foto-16",
+      "src": "/assets/dokumentasi/foto-16.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-17",
+      "src": "/assets/dokumentasi/foto-17.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-18",
+      "src": "/assets/dokumentasi/foto-18.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-19",
+      "src": "/assets/dokumentasi/foto-19.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-20",
+      "src": "/assets/dokumentasi/foto-20.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-21",
+      "src": "/assets/dokumentasi/foto-21.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-22",
+      "src": "/assets/dokumentasi/foto-22.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-23",
+      "src": "/assets/dokumentasi/foto-23.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-24",
+      "src": "/assets/dokumentasi/foto-24.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-25",
+      "src": "/assets/dokumentasi/foto-25.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-26",
+      "src": "/assets/dokumentasi/foto-26.webp",
+      "category": "gerak",
+      "alt": "Dokumentasi kegiatan gerak bersama warga"
+    },
+    {
+      "id": "foto-27",
+      "src": "/assets/dokumentasi/foto-27.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-28",
+      "src": "/assets/dokumentasi/foto-28.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-29",
+      "src": "/assets/dokumentasi/foto-29.webp",
+      "category": "gerak",
+      "alt": "Dokumentasi kegiatan gerak bersama warga"
+    },
+    {
+      "id": "foto-30",
+      "src": "/assets/dokumentasi/foto-30.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-31",
+      "src": "/assets/dokumentasi/foto-31.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-32",
+      "src": "/assets/dokumentasi/foto-32.webp",
+      "category": "lingkungan",
+      "alt": "Dokumentasi suasana lingkungan lorong"
+    },
+    {
+      "id": "foto-33",
+      "src": "/assets/dokumentasi/foto-33.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-34",
+      "src": "/assets/dokumentasi/foto-34.webp",
+      "category": "pertemuan",
+      "alt": "Dokumentasi pertemuan warga"
+    },
+    {
+      "id": "foto-35",
+      "src": "/assets/dokumentasi/foto-35.webp",
+      "category": "gerak",
+      "alt": "Dokumentasi kegiatan gerak bersama warga"
+    },
+    {
+      "id": "foto-36",
+      "src": "/assets/dokumentasi/foto-36.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-37",
+      "src": "/assets/dokumentasi/foto-37.webp",
+      "category": "gerak",
+      "alt": "Dokumentasi kegiatan gerak bersama warga"
+    },
+    {
+      "id": "foto-38",
+      "src": "/assets/dokumentasi/foto-38.webp",
+      "category": "kunjungan",
+      "alt": "Dokumentasi kebersamaan warga dan tamu"
+    },
+    {
+      "id": "foto-39",
+      "src": "/assets/dokumentasi/foto-39.webp",
+      "category": "lingkungan",
+      "alt": "Dokumentasi suasana lingkungan lorong"
+    }
+  ],
+  "videos": [
+    {
+      "id": "video-01",
+      "src": "/assets/dokumentasi/video-01.mp4",
+      "poster": "/assets/dokumentasi/video-01.webp",
+      "title": "Kegiatan gerak bersama"
+    },
+    {
+      "id": "video-02",
+      "src": "/assets/dokumentasi/video-02.mp4",
+      "poster": "/assets/dokumentasi/video-02.webp",
+      "title": "Suasana lingkungan malam"
+    },
+    {
+      "id": "video-03",
+      "src": "/assets/dokumentasi/video-03.mp4",
+      "poster": "/assets/dokumentasi/video-03.webp",
+      "title": "Suasana lingkungan lorong"
+    },
+    {
+      "id": "video-04",
+      "src": "/assets/dokumentasi/video-04.mp4",
+      "poster": "/assets/dokumentasi/video-04.webp",
+      "title": "Suasana lorong pada malam hari"
+    },
+    {
+      "id": "video-05",
+      "src": "/assets/dokumentasi/video-05.mp4",
+      "poster": "/assets/dokumentasi/video-05.webp",
+      "title": "Payung lorong di malam hari"
+    },
+    {
+      "id": "video-06",
+      "src": "/assets/dokumentasi/video-06.mp4",
+      "poster": "/assets/dokumentasi/video-06.webp",
+      "title": "Suasana jalan lorong"
+    },
+    {
+      "id": "video-07",
+      "src": "/assets/dokumentasi/video-07.mp4",
+      "poster": "/assets/dokumentasi/video-07.webp",
+      "title": "Tanaman di lingkungan warga"
+    },
+    {
+      "id": "video-08",
+      "src": "/assets/dokumentasi/video-08.mp4",
+      "poster": "/assets/dokumentasi/video-08.webp",
+      "title": "Kegiatan gerak bersama"
+    },
+    {
+      "id": "video-09",
+      "src": "/assets/dokumentasi/video-09.mp4",
+      "poster": "/assets/dokumentasi/video-09.webp",
+      "title": "Lingkungan dan tanaman"
+    },
+    {
+      "id": "video-10",
+      "src": "/assets/dokumentasi/video-10.mp4",
+      "poster": "/assets/dokumentasi/video-10.webp",
+      "title": "Gerak bersama warga"
+    },
+    {
+      "id": "video-11",
+      "src": "/assets/dokumentasi/video-11.mp4",
+      "poster": "/assets/dokumentasi/video-11.webp",
+      "title": "Kegiatan warga di lorong"
+    },
+    {
+      "id": "video-12",
+      "src": "/assets/dokumentasi/video-12.mp4",
+      "poster": "/assets/dokumentasi/video-12.webp",
+      "title": "Kegiatan gerak bersama"
+    }
+  ]
+}
